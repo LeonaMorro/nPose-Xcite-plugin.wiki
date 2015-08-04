@@ -27,8 +27,8 @@
 | `arousalIncrementPerMinute` | `float`   | If your arousalIncrementPerMinute is less than ~3.0, the Xcite cooldown may trigger between your increments|
 | `maxArousal`                | `integer` | `0-100`, Xcite! will always cut the current Arousal to this value, so be careful if you want to use values other than 100. Also keep in mind, that more than one rule may match and that the Avatar may be influenced in another way. |
 | `textToSpeak`               | `string`  | you must not use the following signs: `, | / ^ §` |
-| `tiltFlag`                  | `integer` | `1`: forces a tilt, `0`: restore the tilt |
-| `tiltDegree`                | ?         | TODO: I simply don't know it currently |
+| `tiltFlag`                  | `integer` | `1`: forces a tilt, `0`: restore the tilt (may or may not work, I never tested it) |
+| `tiltDegree`                | ?         | TODO: I simply don't know it currently (may or may not work, I never tested it) |
 
 [1]: `%AVKEY%` can only be used in a `LINKMSG/SATMSG/NOTSATMSG`<br/>
 
