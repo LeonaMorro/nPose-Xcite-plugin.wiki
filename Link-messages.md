@@ -35,9 +35,9 @@
 #Rule syntax
 
 `!` can be referred to as logical `NOT`<br/>
-`~` can be referred to as logical `AND`
+`&` can be referred to as logical `AND`
 
-`[[!]seatnumber[~[!]seatnumber]....]`
+`[[!]seatnumber[&[!]seatnumber]....]`
 
 EACH matching rule will get applied (logical `OR`)
 
