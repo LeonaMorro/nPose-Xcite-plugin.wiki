@@ -10,7 +10,7 @@
 | ------------ | ------------------------------------------------------------------------------------ | ------------------------------------- |
 | `showMenu`   | `target,basePath[,localPath]`                                                        | shows a (very simple) menu            |
 | `addArousal` | `target,arousalIncrement,maxArousal[,textToSpeak[,kink]]`                            | adding Arousal to someone             |
-| `tiltCock`   | `target,tiltFlag[,tiltDegree]`                                                       | foces or restore a tilt               |
+| `tiltCock`   | `target,tiltFlag[,tiltDegree]`                                                       | foces or restore a tilt (may or may not work, I never tested it) |
 | `clearRules` | -                                                                                    | clears the complete ruleset           |
 | `addRules`   | `seatNumber/rule/arousalIncrementPerMinute[/maxArousal[/kink]][,SeatNumber/rule...]` | adds one or more rules to the ruleset |
 
