@@ -8,7 +8,7 @@
 
 | cmd          | params                                                                               | description                           |
 | ------------ | ------------------------------------------------------------------------------------ | ------------------------------------- |
-| `showMenu`   | `target,basePath[,localPath]`                                                        | shows a (very simple) menu            |
+| (ONLY V0.1)`showMenu`   | `target,basePath[,localPath]`                                                        | shows a (very simple) menu            |
 | `addArousal` | `target,arousalIncrement,maxArousal[,textToSpeak[,kink]]`                            | adding Arousal to someone             |
 | `tiltCock`   | `target,tiltFlag[,tiltDegree]`                                                       | foces or restore a tilt (may or may not work, I never tested it) |
 | `clearRules` | -                                                                                    | clears the complete ruleset           |
@@ -18,10 +18,10 @@
 
 | Name                        | type      | description                                                           |
 | --------------------------- | --------- | --------------------------------------------------------------------- |
-| `target`                    | `mixed`   | AvatarUuid or %AVKEY%<sup>[1]</sup> or seatNumber |
-| `targetSeat`                | `integer` | seatNumber |
-| `basePath`                  | `string`  | %CARDNAME% or the menuPath were the Xcite! menu should be located (important for the Back button). Example: "Main:Utilities:Xcite!"
-| `localPath`                 | `string`  | for internal use, usualy you don't need this |
+| (ONLY V0.1)`target`                    | `mixed`   | AvatarUuid or %AVKEY%<sup>[1]</sup> or seatNumber |
+| (ONLY V0.1)`targetSeat`                | `integer` | seatNumber |
+| (ONLY V0.1)`basePath`                  | `string`  | %CARDNAME% or the menuPath were the Xcite! menu should be located (important for the Back button). Example: "Main:Utilities:Xcite!"
+| (ONLY V0.1)`localPath`                 | `string`  | for internal use, usualy you don't need this |
 | `rule`                      | `string`  | see below |
 | `arousalIncrement`          | `integer` | `-10`?` - 10` (Xcite specification)|
 | `arousalIncrementPerMinute` | `float`   | If your arousalIncrementPerMinute is less than ~3.0, the Xcite cooldown may trigger between your increments|
